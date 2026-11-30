@@ -2,7 +2,7 @@
     "balance": 1000.0,
     "initial_balance": 1000.0,
     "position": null,
-    "last_processed_candle_time": 1795982400000,
+    "last_processed_candle_time": 1796011200000,
     "trades": [],
-    "last_heartbeat_time": 1795999934.2015622
+    "last_heartbeat_time": 1796031387.3009593
 }
