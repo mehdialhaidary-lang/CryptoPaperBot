@@ -11037,3 +11037,49 @@ KeyError: 'slow_ema'
 2026-12-05 04:45:21,533 [INFO] 👤 [Shadow QDS] RENDER/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (22.8) أقل من 40 (Regime: TRENDING_DOWN | Score: 40.0)
 2026-12-05 04:45:21,533 [INFO] [RENDER/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
 2026-12-05 04:45:21,533 [INFO] ✅ انتهت جميع الدورات.
+2026-12-05 13:51:47,778 [INFO] ============================================================
+2026-12-05 13:51:47,779 [INFO] 🤖 GitHub Actions — بدء الدورة لكل الأزواج
+2026-12-05 13:51:47,779 [INFO] ============================================================
+2026-12-05 13:51:47,779 [INFO] 🔍 فحص BTC/USDT...
+2026-12-05 13:51:50,092 [INFO] 📊 [BTC/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $43,469.83 | Fast EMA: 47033.55 | Slow EMA: 53274.88 | RSI: 21.4 | ATR: 2373.61 | Daily Trend Up: False
+2026-12-05 13:51:50,887 [INFO] 👤 [Shadow QDS] BTC/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (21.4) أقل من 40 (Regime: TRENDING_DOWN | Score: 45.0)
+2026-12-05 13:51:50,888 [INFO] [BTC/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:50,888 [INFO] 🔍 فحص ETH/USDT...
+2026-12-05 13:51:51,215 [INFO] 📊 [ETH/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $1,378.81 | Fast EMA: 1460.45 | Slow EMA: 1569.59 | RSI: 28.2 | ATR: 62.65 | Daily Trend Up: False
+2026-12-05 13:51:51,931 [INFO] 👤 [Shadow QDS] ETH/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (28.2) أقل من 40 (Regime: TRENDING_DOWN | Score: 45.0)
+2026-12-05 13:51:51,932 [INFO] [ETH/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:51,932 [INFO] 🔍 فحص SOL/USDT...
+2026-12-05 13:51:52,258 [INFO] 📊 [SOL/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $56.44 | Fast EMA: 60.25 | Slow EMA: 66.28 | RSI: 26.8 | ATR: 2.90 | Daily Trend Up: False
+2026-12-05 13:51:52,972 [INFO] 👤 [Shadow QDS] SOL/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (26.8) أقل من 40 (Regime: TRENDING_DOWN | Score: 45.0)
+2026-12-05 13:51:52,972 [INFO] [SOL/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:52,973 [INFO] 🔍 فحص LINK/USDT...
+2026-12-05 13:51:53,297 [INFO] 📊 [LINK/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $7.40 | Fast EMA: 7.83 | Slow EMA: 8.47 | RSI: 26.1 | ATR: 0.34 | Daily Trend Up: False
+2026-12-05 13:51:54,019 [INFO] 👤 [Shadow QDS] LINK/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (26.1) أقل من 40 (Regime: TRENDING_DOWN | Score: 45.0)
+2026-12-05 13:51:54,019 [INFO] [LINK/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:54,019 [INFO] 🔍 فحص BNB/USDT...
+2026-12-05 13:51:54,344 [INFO] 📊 [BNB/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $432.23 | Fast EMA: 460.62 | Slow EMA: 510.61 | RSI: 23.9 | ATR: 19.47 | Daily Trend Up: False
+2026-12-05 13:51:55,061 [INFO] 👤 [Shadow QDS] BNB/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (23.9) أقل من 40 (Regime: TRENDING_DOWN | Score: 40.0)
+2026-12-05 13:51:55,062 [INFO] [BNB/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:55,062 [INFO] 🔍 فحص SUI/USDT...
+2026-12-05 13:51:55,388 [INFO] 📊 [SUI/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $0.55 | Fast EMA: 0.58 | Slow EMA: 0.63 | RSI: 30.7 | ATR: 0.03 | Daily Trend Up: False
+2026-12-05 13:51:55,995 [INFO] 👤 [Shadow QDS] SUI/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (30.7) أقل من 40 (Regime: TRENDING_DOWN | Score: 45.0)
+2026-12-05 13:51:55,995 [INFO] [SUI/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:55,995 [INFO] 🔍 فحص RENDER/USDT...
+2026-12-05 13:51:56,321 [INFO] 📊 [RENDER/USDT] شمعة مغلقة [2026-12-05 08:00:00+00:00] | Close: $1.02 | Fast EMA: 1.10 | Slow EMA: 1.20 | RSI: 23.4 | ATR: 0.05 | Daily Trend Up: False
+2026-12-05 13:51:56,930 [INFO] 👤 [Shadow QDS] RENDER/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (23.4) أقل من 40 (Regime: TRENDING_DOWN | Score: 45.0)
+2026-12-05 13:51:56,930 [INFO] [RENDER/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-05 13:51:57,057 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:51:57,528 [INFO] 💓 [BTC/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:51:57,640 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:51:57,989 [INFO] 💓 [ETH/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:51:58,117 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:51:58,483 [INFO] 💓 [SOL/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:51:58,577 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:51:58,942 [INFO] 💓 [LINK/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:51:59,042 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:51:59,411 [INFO] 💓 [BNB/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:51:59,505 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:51:59,866 [INFO] 💓 [SUI/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:51:59,969 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
+2026-12-05 13:52:00,341 [INFO] 💓 [RENDER/USDT] نبضة حياة (uptime: 0.0h)
+2026-12-05 13:52:00,341 [INFO] ✅ انتهت جميع الدورات.
