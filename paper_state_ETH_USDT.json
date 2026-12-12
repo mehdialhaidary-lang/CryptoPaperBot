@@ -2,7 +2,7 @@
     "balance": 1000.943827259163,
     "initial_balance": 1000.0,
     "position": null,
-    "last_processed_candle_time": 1797004800000,
+    "last_processed_candle_time": 1797048000000,
     "trades": [
         {
             "entry_time": "2026-09-11 17:17:20.389328+00:00",
@@ -45,5 +45,5 @@
             "balance_after": 1000.943827259163
         }
     ],
-    "last_heartbeat_time": 1797021423.5297768
+    "last_heartbeat_time": 1797072369.4128275
 }
