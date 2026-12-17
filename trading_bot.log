@@ -12199,3 +12199,35 @@ KeyError: 'slow_ema'
 2026-12-17 14:39:18,223 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
 2026-12-17 14:39:18,612 [INFO] 💓 [RENDER/USDT] نبضة حياة (uptime: 0.0h)
 2026-12-17 14:39:18,612 [INFO] ✅ انتهت جميع الدورات.
+2026-12-17 19:23:35,658 [INFO] ============================================================
+2026-12-17 19:23:35,658 [INFO] 🤖 GitHub Actions — بدء الدورة لكل الأزواج
+2026-12-17 19:23:35,658 [INFO] ============================================================
+2026-12-17 19:23:35,658 [INFO] 🔍 فحص BTC/USDT...
+2026-12-17 19:23:37,478 [INFO] 📊 [BTC/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $45,536.40 | Fast EMA: 45002.75 | Slow EMA: 45682.71 | RSI: 49.8 | ATR: 1095.74 | Daily Trend Up: False
+2026-12-17 19:23:38,087 [INFO] 👤 [Shadow QDS] BTC/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_DOWN | Score: 50.0)
+2026-12-17 19:23:38,087 [INFO] [BTC/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:38,087 [INFO] 🔍 فحص ETH/USDT...
+2026-12-17 19:23:38,338 [INFO] 📊 [ETH/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $1,466.84 | Fast EMA: 1410.11 | Slow EMA: 1416.12 | RSI: 59.5 | ATR: 37.28 | Daily Trend Up: False
+2026-12-17 19:23:38,816 [INFO] 👤 [Shadow QDS] ETH/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_DOWN | Score: 50.0)
+2026-12-17 19:23:38,816 [INFO] [ETH/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:38,816 [INFO] 🔍 فحص SOL/USDT...
+2026-12-17 19:23:39,062 [INFO] 📊 [SOL/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $57.15 | Fast EMA: 55.95 | Slow EMA: 56.40 | RSI: 55.4 | ATR: 1.30 | Daily Trend Up: False
+2026-12-17 19:23:39,538 [INFO] 👤 [Shadow QDS] SOL/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_DOWN | Score: 50.0)
+2026-12-17 19:23:39,538 [INFO] [SOL/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:39,538 [INFO] 🔍 فحص LINK/USDT...
+2026-12-17 19:23:39,787 [INFO] 📊 [LINK/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $7.53 | Fast EMA: 7.25 | Slow EMA: 7.15 | RSI: 64.2 | ATR: 0.19 | Daily Trend Up: False
+2026-12-17 19:23:40,263 [INFO] 👤 [Shadow QDS] LINK/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_UP | Score: 80.0)
+2026-12-17 19:23:40,263 [INFO] [LINK/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:40,263 [INFO] 🔍 فحص BNB/USDT...
+2026-12-17 19:23:40,511 [INFO] 📊 [BNB/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $440.30 | Fast EMA: 434.27 | Slow EMA: 437.68 | RSI: 53.2 | ATR: 8.15 | Daily Trend Up: False
+2026-12-17 19:23:40,991 [INFO] 👤 [Shadow QDS] BNB/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_DOWN | Score: 50.0)
+2026-12-17 19:23:40,991 [INFO] [BNB/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:40,991 [INFO] 🔍 فحص SUI/USDT...
+2026-12-17 19:23:41,240 [INFO] 📊 [SUI/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $0.57 | Fast EMA: 0.55 | Slow EMA: 0.55 | RSI: 57.3 | ATR: 0.01 | Daily Trend Up: False
+2026-12-17 19:23:41,713 [INFO] 👤 [Shadow QDS] SUI/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_DOWN | Score: 50.0)
+2026-12-17 19:23:41,713 [INFO] [SUI/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:41,713 [INFO] 🔍 فحص RENDER/USDT...
+2026-12-17 19:23:41,962 [INFO] 📊 [RENDER/USDT] شمعة مغلقة [2026-12-17 12:00:00+00:00] | Close: $1.04 | Fast EMA: 1.01 | Slow EMA: 1.01 | RSI: 59.6 | ATR: 0.03 | Daily Trend Up: False
+2026-12-17 19:23:42,438 [INFO] 👤 [Shadow QDS] RENDER/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_DOWN | Score: 50.0)
+2026-12-17 19:23:42,438 [INFO] [RENDER/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-17 19:23:42,438 [INFO] ✅ انتهت جميع الدورات.
