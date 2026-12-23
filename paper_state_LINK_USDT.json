@@ -1,8 +1,16 @@
 {
     "balance": 986.3608786961962,
     "initial_balance": 1000.0,
-    "position": null,
-    "last_processed_candle_time": 1798027200000,
+    "position": {
+        "entry_time": "2026-12-23 21:20:57.517106+00:00",
+        "entry_price": 7.6873774,
+        "highest_price": 7.6873774,
+        "atr_dist": 0.34887177636691735,
+        "sl": 7.338505623633083,
+        "tp": 8.559556840917294,
+        "units": 56.54575379917321
+    },
+    "last_processed_candle_time": 1798041600000,
     "trades": [
         {
             "entry_time": "2026-10-05 08:40:16.860269+00:00",
