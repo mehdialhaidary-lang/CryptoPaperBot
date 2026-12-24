@@ -4,13 +4,13 @@
     "position": {
         "entry_time": "2026-12-23 21:20:57.517106+00:00",
         "entry_price": 7.6873774,
-        "highest_price": 7.81,
+        "highest_price": 8.029,
         "atr_dist": 0.34887177636691735,
-        "sl": 7.461128223633082,
+        "sl": 7.680128223633083,
         "tp": 8.559556840917294,
         "units": 56.54575379917321
     },
-    "last_processed_candle_time": 1798070400000,
+    "last_processed_candle_time": 1798099200000,
     "trades": [
         {
             "entry_time": "2026-10-05 08:40:16.860269+00:00",
@@ -26,5 +26,5 @@
             "balance_after": 986.3608786961962
         }
     ],
-    "last_heartbeat_time": 1798098973.225122
+    "last_heartbeat_time": 1798126384.2945297
 }
