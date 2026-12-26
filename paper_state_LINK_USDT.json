@@ -1,16 +1,8 @@
 {
-    "balance": 986.3608786961962,
+    "balance": 999.6514355545845,
     "initial_balance": 1000.0,
-    "position": {
-        "entry_time": "2026-12-23 21:20:57.517106+00:00",
-        "entry_price": 7.6873774,
-        "highest_price": 8.029,
-        "atr_dist": 0.34887177636691735,
-        "sl": 7.680128223633083,
-        "tp": 8.559556840917294,
-        "units": 56.54575379917321
-    },
-    "last_processed_candle_time": 1798214400000,
+    "position": null,
+    "last_processed_candle_time": 1798228800000,
     "trades": [
         {
             "entry_time": "2026-10-05 08:40:16.860269+00:00",
@@ -24,7 +16,20 @@
             "reason": "REVERSE SIGNAL 🔄",
             "exit_reason": "REVERSE_CROSS",
             "balance_after": 986.3608786961962
+        },
+        {
+            "entry_time": "2026-12-23 21:20:57.517106+00:00",
+            "exit_time": "2026-12-26 00:37:48.946675+00:00",
+            "entry_price": 7.6873774,
+            "exit_price": 7.9434357,
+            "gross_pnl_usd": 14.7936,
+            "fees_usd": 0.8842,
+            "slippage_usd": 0.6189,
+            "pnl": 13.2906,
+            "reason": "TIME EXIT ⏳ (استغرق 51h دون زخم)",
+            "exit_reason": "TIME_EXIT",
+            "balance_after": 999.6514355545845
         }
     ],
-    "last_heartbeat_time": 1798211654.2154026
+    "last_heartbeat_time": 1798245475.2566502
 }
