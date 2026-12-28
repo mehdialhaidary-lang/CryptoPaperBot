@@ -14174,3 +14174,35 @@ KeyError: 'slow_ema'
 2026-12-27 23:57:52,345 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
 2026-12-27 23:57:52,630 [INFO] 💓 [RENDER/USDT] نبضة حياة (uptime: 0.0h)
 2026-12-27 23:57:52,631 [INFO] ✅ انتهت جميع الدورات.
+2026-12-28 05:57:06,616 [INFO] ============================================================
+2026-12-28 05:57:06,616 [INFO] 🤖 GitHub Actions — بدء الدورة لكل الأزواج
+2026-12-28 05:57:06,616 [INFO] ============================================================
+2026-12-28 05:57:06,616 [INFO] 🔍 فحص BTC/USDT...
+2026-12-28 05:57:08,545 [INFO] 📊 [BTC/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $48,596.84 | Fast EMA: 49415.62 | Slow EMA: 48802.61 | RSI: 47.1 | ATR: 844.23 | Daily Trend Up: True
+2026-12-28 05:57:09,191 [INFO] 👤 [Shadow QDS] BTC/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج (Regime: TRENDING_UP | Score: 90.0)
+2026-12-28 05:57:09,191 [INFO] [BTC/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:09,191 [INFO] 🔍 فحص ETH/USDT...
+2026-12-28 05:57:09,477 [INFO] 📊 [ETH/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $1,564.82 | Fast EMA: 1583.63 | Slow EMA: 1565.26 | RSI: 49.0 | ATR: 28.27 | Daily Trend Up: True
+2026-12-28 05:57:10,066 [INFO] 👤 [Shadow QDS] ETH/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج (Regime: TRENDING_UP | Score: 90.0)
+2026-12-28 05:57:10,067 [INFO] [ETH/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:10,067 [INFO] 🔍 فحص SOL/USDT...
+2026-12-28 05:57:10,354 [INFO] 📊 [SOL/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $59.38 | Fast EMA: 60.16 | Slow EMA: 60.05 | RSI: 44.6 | ATR: 1.07 | Daily Trend Up: False
+2026-12-28 05:57:10,934 [INFO] 👤 [Shadow QDS] SOL/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 52.5)
+2026-12-28 05:57:10,934 [INFO] [SOL/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:10,934 [INFO] 🔍 فحص LINK/USDT...
+2026-12-28 05:57:11,221 [INFO] 📊 [LINK/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $7.65 | Fast EMA: 7.79 | Slow EMA: 7.81 | RSI: 41.0 | ATR: 0.14 | Daily Trend Up: False
+2026-12-28 05:57:11,934 [INFO] 👤 [Shadow QDS] LINK/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 52.5)
+2026-12-28 05:57:11,934 [INFO] [LINK/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:11,935 [INFO] 🔍 فحص BNB/USDT...
+2026-12-28 05:57:12,221 [INFO] 📊 [BNB/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $461.00 | Fast EMA: 466.53 | Slow EMA: 462.77 | RSI: 46.7 | ATR: 6.26 | Daily Trend Up: False
+2026-12-28 05:57:12,805 [INFO] 👤 [Shadow QDS] BNB/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: TRENDING_UP | Score: 65.0)
+2026-12-28 05:57:12,805 [INFO] [BNB/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:12,805 [INFO] 🔍 فحص SUI/USDT...
+2026-12-28 05:57:13,091 [INFO] 📊 [SUI/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $0.56 | Fast EMA: 0.57 | Slow EMA: 0.57 | RSI: 41.7 | ATR: 0.01 | Daily Trend Up: False
+2026-12-28 05:57:13,672 [INFO] 👤 [Shadow QDS] SUI/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 52.5)
+2026-12-28 05:57:13,672 [INFO] [SUI/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:13,672 [INFO] 🔍 فحص RENDER/USDT...
+2026-12-28 05:57:13,957 [INFO] 📊 [RENDER/USDT] شمعة مغلقة [2026-12-28 00:00:00+00:00] | Close: $1.00 | Fast EMA: 1.02 | Slow EMA: 1.03 | RSI: 39.3 | ATR: 0.02 | Daily Trend Up: False
+2026-12-28 05:57:14,537 [INFO] 👤 [Shadow QDS] RENDER/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط · RSI (39.3) أقل من 40 (Regime: SIDEWAYS | Score: 50.0)
+2026-12-28 05:57:14,537 [INFO] [RENDER/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2026-12-28 05:57:14,538 [INFO] ✅ انتهت جميع الدورات.
