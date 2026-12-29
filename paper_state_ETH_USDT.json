@@ -10,7 +10,7 @@
         "tp": 1713.9562633769726,
         "units": 0.36175875267562846
     },
-    "last_processed_candle_time": 1798488000000,
+    "last_processed_candle_time": 1798502400000,
     "trades": [
         {
             "entry_time": "2026-09-11 17:17:20.389328+00:00",
@@ -53,5 +53,5 @@
             "balance_after": 1000.943827259163
         }
     ],
-    "last_heartbeat_time": 1798504774.746958
+    "last_heartbeat_time": 1798530161.1288564
 }
