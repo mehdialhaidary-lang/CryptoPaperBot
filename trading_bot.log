@@ -14736,3 +14736,35 @@ KeyError: 'slow_ema'
 2026-12-31 19:03:31,772 [WARNING] ⚠️ فشل استدعاء Gemini API: HTTP Error 404: Not Found
 2026-12-31 19:03:32,175 [INFO] 💓 [RENDER/USDT] نبضة حياة (uptime: 0.0h)
 2026-12-31 19:03:32,175 [INFO] ✅ انتهت جميع الدورات.
+2027-01-01 00:40:25,302 [INFO] ============================================================
+2027-01-01 00:40:25,302 [INFO] 🤖 GitHub Actions — بدء الدورة لكل الأزواج
+2027-01-01 00:40:25,302 [INFO] ============================================================
+2027-01-01 00:40:25,302 [INFO] 🔍 فحص BTC/USDT...
+2027-01-01 00:40:27,115 [INFO] 📊 [BTC/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $49,382.95 | Fast EMA: 49728.72 | Slow EMA: 49172.48 | RSI: 51.3 | ATR: 881.04 | Daily Trend Up: True
+2027-01-01 00:40:27,718 [INFO] 👤 [Shadow QDS] BTC/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج (Regime: SIDEWAYS | Score: 65.0)
+2027-01-01 00:40:27,718 [INFO] [BTC/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:27,718 [INFO] 🔍 فحص ETH/USDT...
+2027-01-01 00:40:27,966 [INFO] 📊 [ETH/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $1,599.62 | Fast EMA: 1604.15 | Slow EMA: 1580.92 | RSI: 54.1 | ATR: 30.64 | Daily Trend Up: True
+2027-01-01 00:40:28,448 [INFO] 👤 [Shadow QDS] ETH/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج (Regime: SIDEWAYS | Score: 65.0)
+2027-01-01 00:40:28,448 [INFO] [ETH/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:28,448 [INFO] 🔍 فحص SOL/USDT...
+2027-01-01 00:40:28,696 [INFO] 📊 [SOL/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $59.81 | Fast EMA: 60.11 | Slow EMA: 59.95 | RSI: 48.9 | ATR: 1.25 | Daily Trend Up: False
+2027-01-01 00:40:29,177 [INFO] 👤 [Shadow QDS] SOL/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 55.0)
+2027-01-01 00:40:29,177 [INFO] [SOL/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:29,177 [INFO] 🔍 فحص LINK/USDT...
+2027-01-01 00:40:29,430 [INFO] 📊 [LINK/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $7.41 | Fast EMA: 7.53 | Slow EMA: 7.60 | RSI: 42.8 | ATR: 0.17 | Daily Trend Up: False
+2027-01-01 00:40:29,908 [INFO] 👤 [Shadow QDS] LINK/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 52.5)
+2027-01-01 00:40:29,908 [INFO] [LINK/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:29,908 [INFO] 🔍 فحص BNB/USDT...
+2027-01-01 00:40:30,156 [INFO] 📊 [BNB/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $463.60 | Fast EMA: 465.61 | Slow EMA: 463.09 | RSI: 50.3 | ATR: 6.54 | Daily Trend Up: False
+2027-01-01 00:40:30,672 [INFO] 👤 [Shadow QDS] BNB/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 55.0)
+2027-01-01 00:40:30,672 [INFO] [BNB/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:30,672 [INFO] 🔍 فحص SUI/USDT...
+2027-01-01 00:40:30,919 [INFO] 📊 [SUI/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $0.55 | Fast EMA: 0.55 | Slow EMA: 0.56 | RSI: 45.5 | ATR: 0.01 | Daily Trend Up: False
+2027-01-01 00:40:31,398 [INFO] 👤 [Shadow QDS] SUI/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 55.0)
+2027-01-01 00:40:31,398 [INFO] [SUI/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:31,398 [INFO] 🔍 فحص RENDER/USDT...
+2027-01-01 00:40:31,644 [INFO] 📊 [RENDER/USDT] شمعة مغلقة [2026-12-31 20:00:00+00:00] | Close: $0.99 | Fast EMA: 1.00 | Slow EMA: 1.00 | RSI: 47.1 | ATR: 0.02 | Daily Trend Up: False
+2027-01-01 00:40:32,123 [INFO] 👤 [Shadow QDS] RENDER/USDT | Legacy: WAIT (State: FLAT) | QDS: WAIT | QDS WAIT: لا يوجد تقاطع EMA صاعد طازج · الاتجاه اليومي هابط (Regime: SIDEWAYS | Score: 55.0)
+2027-01-01 00:40:32,123 [INFO] [RENDER/USDT] ✅ الدورة مكتملة. (Legacy: WAIT [FLAT])
+2027-01-01 00:40:32,124 [INFO] ✅ انتهت جميع الدورات.
